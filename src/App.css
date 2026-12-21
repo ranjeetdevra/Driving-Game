@@ -1,0 +1,18 @@
+.wheel {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 12px solid white;
+  margin: 20px auto;
+  position: relative;
+}
+
+.wheel-mark {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 12px;
+  height: 40px;
+  background: orange;
+  transform: translate(-50%);
+}
